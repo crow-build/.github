@@ -1,15 +1,20 @@
 <p align="center">
-  <img src="crow-mark.png" width="96" height="96" alt="Crow" />
+  <a href="https://crow.build"><img src="https://raw.githubusercontent.com/crow-build/crow/73cd463f5c7ba10ffe5e2f9788fa9e7080296c01/site/public/og.png" width="560" alt="Crow — Native Android. Pure Kotlin."></a>
 </p>
 
-<h3 align="center">Crow</h3>
+<p align="center">
+  <a href="https://crow.build/docs/start/installation"><strong>Get started</strong></a> ·
+  <a href="https://crow.build/docs/start/from-compose">Coming from Compose</a> ·
+  <a href="https://crow.build/docs">Docs</a> ·
+  <a href="https://github.com/crow-build/crow">Source</a>
+</p>
 
-<p align="center"><em>Native Android UI in Kotlin. Components run once; state changes update only what they touch.</em></p>
+**Crow is an open-source UI framework for native Android apps.** Write a screen in Kotlin, change it while it runs on your device, and test interactions on the JVM. When a value changes, Crow updates only the parts of the screen that read it.
 
-Crow is an Android-only UI framework built on a K2 compiler plugin and fine-grained signals: no recomposition, routing, state, persistence and dependency injection that work together out of the box, and a dev loop that builds and hot-reloads without Gradle. It is made to be just as easy for AI coding agents as for people.
+### Try Crow
 
-- **Docs:** [crow.build](https://crow.build)
-- **Source:** [crow-build/crow](https://github.com/crow-build/crow)
-- **License:** Apache-2.0
+- [Build your first app](https://crow.build/docs/start/first-app) and see how state connects to the UI.
+- [Explore the Showcase app](https://github.com/crow-build/crow/tree/main/apps/showcase) for working examples of layouts, navigation, and theming.
+- [Set up a coding agent](https://crow.build/docs/tools/ai-agents) to build and test your app.
 
-Crow is pre-1.0 and changing fast.
+Crow is pre-1.0. APIs may change. [Apache 2.0 license](https://github.com/crow-build/crow/blob/main/LICENSE)
